@@ -37,5 +37,5 @@ jobs:
           context: ./${{ matrix.service.dir }}
           push: true
           tags: |
-            zayanifss/${{ matrix.service.image }}:latest
-            zayanifss/${{ matrix.service.image }}:${{ github.event.workflow_run.head_sha }}
+              fatmabaccari/${{ matrix.service.image }}:latest
+              fatmabaccari/${{ matrix.service.image }}:${{ github.event.workflow_run.head_sha }}
